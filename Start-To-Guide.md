@@ -44,3 +44,14 @@ For this example the star network example will be used.
 ### Gateway node
 
 Do exactly the same for the examples\star_push_gateway_example, name this project star_push_gateway_example
+
+## Program the nodes
+
+Program the endpoint to one or more nodes, program the gateway to an other one.
+Currently we use the [Olimex MSP430-JTAG-TINY-V2](https://www.olimex.com/Products/MSP430/JTAG/MSP430-JTAG-TINY-V2/).
+
+## Debug
+
+* You can use the d7-oss-logger in tools\PyLogger to log debug or application date.
+* You can use the file d7aoss\framework\log.h to define the loglevel of the framework.
+* Tracing can be enabled by project properties - Build - MSP430-Compiler - Advanced Options - Entry/Exit Hook Options - select name in both entry_param and exit_param.
