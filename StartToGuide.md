@@ -18,5 +18,6 @@ For OOS-7, the Free (16 KB code limit for MSP430) can be used.
 * select the empty project template and click finish
 * when using a cc430, choose the correct platform in hal/cc430/platforms/platform.h
 * in the phy directory include only the used radio in the build, exclude all others (e.g. stub)
+  (right click the folder - Biuld - Exclude resource from build)
 * in the hal directory include only the used hardware in the build, exclude all others (e.g. stub)
 * build the project
