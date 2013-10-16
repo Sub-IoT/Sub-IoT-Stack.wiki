@@ -23,4 +23,12 @@ For OOS-7, the Free (16 KB code limit for MSP430) can be used.
 * build the project
 
 ## Test Example Application
+For this example the star network example will be used.
 
+### Endpoint node
+
+* Create a new CCS Project
+** Name: star_push_endpoint_example
+** As location, use examples\star_push_endpoint_example of the repository
+** Select the correct device
+** Select "Empty Project"
