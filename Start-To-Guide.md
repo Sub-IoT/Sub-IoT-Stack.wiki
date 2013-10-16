@@ -21,3 +21,6 @@ For OOS-7, the Free (16 KB code limit for MSP430) can be used.
   (right click the folder - Biuld - Exclude resource from build)
 * in the hal directory include only the used hardware in the build, exclude all others (e.g. stub)
 * build the project
+
+## Test Example Application
+
