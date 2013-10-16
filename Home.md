@@ -1,1 +1,1 @@
-[Start To Guide](https://github.com/CoSys-Lab/dash7-ap-open-source-stack/wiki/StartToGuide)
+[Start To Guide](https://github.com/CoSys-Lab/dash7-ap-open-source-stack/wiki/Start-To-Guide)
