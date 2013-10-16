@@ -57,3 +57,4 @@ Currently we use the [Olimex MSP430-JTAG-TINY-V2](https://www.olimex.com/Product
 * Tracing can be enabled by project properties - Build - MSP430-Compiler - Advanced Options - Entry/Exit Hook Options - select name in both entry_param and exit_param.
 
 If you use the logger on the gateway of the example and have one endnode programmed you should have an output similar to:
+![Logger](images/logger.png)
