@@ -12,10 +12,10 @@ For OOS-7, the Free (16 KB code limit for MSP430) can be used.
 
 ## Import the d7aoss library in CCS
 * create new CCS project
-* use project name "d7aoss" and output type "static library"
-* do not use the default location but point it to /d7aoss in the repository
-* select CC430F5137 as device, or the one suited for your hardware
-* select the empty project template and click finish
+ * use project name "d7aoss" and output type "static library"
+ * do not use the default location but point it to /d7aoss in the repository
+ * select CC430F5137 as device, or the one suited for your hardware
+ * select the empty project template and click finish
 * when using a cc430, choose the correct platform in hal/cc430/platforms/platform.h
 * in the phy directory include only the used radio in the build, exclude all others (e.g. stub)
   (right click the folder - Biuld - Exclude resource from build)
@@ -29,6 +29,18 @@ For this example the star network example will be used.
 
 * Create a new CCS Project
  * Name: star_push_endpoint_example
+ * Output Type: Executable
  * As location, use examples\star_push_endpoint_example of the repository
  * Select the correct device
  * Select "Empty Project"
+* Configure application to use d7aoss
+ * go to project properties (right click on project - properties)
+ * Build - Dependencies - Add - d7aoss
+ * Build - MSP430 Compiler - Include Options - Add Icon - Workspace - d7aoss
+* Configure linker
+ * open lnk_cc430f*.cmd
+ * add ` -l "../../../d7aoss/Debug/d7aoss.lib"` at the end of the file the path should point to the d7aoss.lib file created by the d7aoss project
+
+### Gateway node
+
+Do exactly the same for the examples\star_push_gateway_example, name this project star_push_gateway_example
