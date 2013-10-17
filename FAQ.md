@@ -9,3 +9,29 @@
   Pip for windows can be installed from https://sites.google.com/site/pydatalog/python/pip-for-windows
    
 [![githalytics.com alpha](https://cruel-carlota.pagodabox.com/725ca2b507c1d85404803b081f882cab "githalytics.com")](http://githalytics.com/CoSys-Lab/dash7-ap-open-source-stack)
+
+3. **PyLogger tool under Mac OS X**
+
+
+Python is installed by default on OS X.
+
+To install pip you should open Terminal (located in /Applications/Utilities/) and run following command
+
+`sudo easy_install pip`
+
+Enter your password
+
+After the process completed, we'll use pip to install colorama & pyserial with following commands
+
+`sudo pip install colorama`
+
+`sudo pip install pyserial`
+
+To use the TTL-232R-3V3 serial cable, additional drivers should be installed from http://www.ftdichip.com/Drivers/VCP.htm
+
+Verify the installation by using `ls /dev/tty.*` 
+There should be an interface that starting with: "/dev/cu.usbserial"
+
+To run the pylogger, enter `python d7-oss-logger.py /dev/tty.usbserial-FTG7QFLS` 
+
+Make sure "/dev/usbserial-FTG7QFLS" matches the interface found in the previous command.
