@@ -4,7 +4,7 @@
    
 2. **What are the requirements for the PyLogger tool**
 
-   You have to use python2, python3 is not yet supported. The requirements are in requirements.txt and can be installed using `pip -r requirements.txt`
+   You have to use python2, python3 is not yet supported. The requirements are in requirements.txt and can be installed using `pip install -r requirements.txt`
 
   Pip for windows can be installed from https://sites.google.com/site/pydatalog/python/pip-for-windows
    
