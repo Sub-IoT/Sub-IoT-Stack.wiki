@@ -2,6 +2,10 @@
 
 [FAQ](https://github.com/CoSys-Lab/dash7-ap-open-source-stack/wiki/FAQ)
 
+## Contact
+
+Google groups: dash7-ap-oss@googlegroups.com
+
 ## Contribute
 
 Fork this repository and publish your work in your fork. If you got something finished, put it in a branch and make a pull request. It will get reviewed and merged if the source quality is good enough or we will contact you. If you contribute good code for some time you get access to the main repository.
