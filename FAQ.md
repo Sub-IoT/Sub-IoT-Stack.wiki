@@ -35,3 +35,8 @@
   To run the pylogger, enter `python d7-oss-logger.py /dev/tty.usbserial-FTG7QFLS` 
 
   Make sure "/dev/usbserial-FTG7QFLS" matches the interface found in the previous command.
+
+4. **Olimex drivers en Windows 8/8.1**
+
+  Daar de Olimex drivers niet door Microsoft ondertekend zijn moet er kleine omweg genomen worden om deze te installeren. Volg onderstaand document. Dit is geschreven voor Windows 8 maar is mits wat zoeken ook bruikbaar voor 8.1
+http://www.download.infobits.nl/win8_unsigned_driver.pdf
