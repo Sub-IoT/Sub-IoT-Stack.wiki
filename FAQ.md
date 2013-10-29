@@ -13,26 +13,25 @@
    
 3. **PyLogger tool under Mac OS X**
 
+  Python is installed by default on OS X.
+  
+  To install pip you should open Terminal (located in /Applications/Utilities/) and run following command
 
-Python is installed by default on OS X.
+  `sudo easy_install pip`
 
-To install pip you should open Terminal (located in /Applications/Utilities/) and run following command
+  Enter your password
 
-`sudo easy_install pip`
+  After the process completed, we'll use pip to install colorama & pyserial with following commands
 
-Enter your password
+  `sudo pip install colorama`
 
-After the process completed, we'll use pip to install colorama & pyserial with following commands
+  `sudo pip install pyserial`
 
-`sudo pip install colorama`
+  To use the TTL-232R-3V3 serial cable, additional drivers should be installed from http://www.ftdichip.com/Drivers/VCP.htm
 
-`sudo pip install pyserial`
+  Verify the installation by using `ls /dev/tty.*` 
+  There should be an interface that starting with: "/dev/cu.usbserial"
 
-To use the TTL-232R-3V3 serial cable, additional drivers should be installed from http://www.ftdichip.com/Drivers/VCP.htm
+  To run the pylogger, enter `python d7-oss-logger.py /dev/tty.usbserial-FTG7QFLS` 
 
-Verify the installation by using `ls /dev/tty.*` 
-There should be an interface that starting with: "/dev/cu.usbserial"
-
-To run the pylogger, enter `python d7-oss-logger.py /dev/tty.usbserial-FTG7QFLS` 
-
-Make sure "/dev/usbserial-FTG7QFLS" matches the interface found in the previous command.
+  Make sure "/dev/usbserial-FTG7QFLS" matches the interface found in the previous command.
