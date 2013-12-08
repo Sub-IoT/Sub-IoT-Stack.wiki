@@ -4,9 +4,9 @@ Note: Currently this guide is for Windows OS
 
 TI CSS can be downloaded [here](http://www.ti.com/tool/ccstudio). 
 
-For OOS-7, the Free (16 KB code limit for MSP430) can be used.
+For OSS-7, the Free (16 KB code limit for MSP430) can be used.
 
-## Clone the OOS-7 repository
+## Clone the OSS-7 repository
 
 `git clone https://github.com/CoSys-Lab/dash7-ap-open-source-stack.git`
 
