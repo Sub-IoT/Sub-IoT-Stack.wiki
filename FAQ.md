@@ -38,5 +38,4 @@
 
 4. **Olimex drivers en Windows 8/8.1**
 
-  Daar de Olimex drivers niet door Microsoft ondertekend zijn moet er kleine omweg genomen worden om deze te installeren. Volg onderstaand document. Dit is geschreven voor Windows 8 maar is mits wat zoeken ook bruikbaar voor 8.1
-http://www.download.infobits.nl/win8_unsigned_driver.pdf
+  The Olimex driver are not signed by Microsoft, you need to reboot in advanced mode to install unsigned drivers: http://www.download.infobits.nl/win8_unsigned_driver.pdf
