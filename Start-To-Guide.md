@@ -50,10 +50,14 @@ Do exactly the same for the examples\star_push_gateway_example, name this projec
 Program the endpoint to one or more nodes, program the gateway to an other one.
 Currently we use the [Olimex MSP430-JTAG-TINY-V2](https://www.olimex.com/Products/MSP430/JTAG/MSP430-JTAG-TINY-V2/).
 
+## RSS Logger
+* You can use the d7-logger in tools\pylogger_rss to log the data of the star_push_gateway_example.
+
 ## Debug / Log
 
-* You can use the d7-oss-logger in tools\PyLogger to log debug or application date.
+* You can use the d7-oss-logger in tools\PyLogger to log debug or application data. 
 * You can use the file d7aoss\framework\log.h to define the loglevel of the framework.
+* With the star_push_gateway_example you will not see any information if you do not enable any logging in log.h, since the application itself does not use the methods in log.h
 * Tracing can be enabled by project properties - Build - MSP430-Compiler - Advanced Options - Entry/Exit Hook Options - select name in both entry_param and exit_param.
 
 If you use the logger on the gateway of the example and have one endnode programmed you should have an output similar to:
