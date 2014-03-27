@@ -41,9 +41,9 @@
   The Olimex driver are not signed by Microsoft, you need to reboot in advanced mode to install unsigned drivers: http://www.download.infobits.nl/win8_unsigned_driver.pdf
 
 
-5. **Program will not fit in available memory**
+5. **Error: "Program will not fit in available memory"**
 
   Your code size exceeds the available memory of the hardware, you can optimize your code size in CCS using project properties > CCS Build > MSP430 Compiler > Optimization.
 Read the compiler's documentation to know the impact of the optimization on your code.
 
-   Tip: 2. global optimization is a good trade-off. Take into account 'volatile' variables!
+   Tip: "2. global optimization" is a good trade-off. Take into account 'volatile' variables!
