@@ -38,7 +38,7 @@
 
 4. **Olimex drivers en Windows 8/8.1**
 
-  The Olimex driver are not signed by Microsoft, you need to reboot in advanced mode to install unsigned drivers: http://www.download.infobits.nl/win8_unsigned_driver.pdf
+  The Olimex driver are not signed by Microsoft, you need to reboot in advanced mode to install unsigned drivers: http://www.makeuseof.com/tag/how-can-i-install-hardware-with-unsigned-drivers-in-windows-8/
 
 
 5. **Error: "Program will not fit in available memory"**
