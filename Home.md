@@ -1,9 +1,9 @@
 ## Welcome
 
-For more information please visit our [website](http://oss-7.cosys.be/).
-The [Quickstart](http://cosys-lab.github.io/dash7-ap-open-source-stack/pages/quickstart.html) is reachable through this website.
+For more information please visit our [website](http://mosaic-lopow.github.io/dash7-ap-open-source-stack/).
+The [Quickstart](http://mosaic-lopow.github.io/dash7-ap-open-source-stack/pages/quickstart.html) is reachable through this website.
 
-A FAQ is available [here](https://github.com/CoSys-Lab/dash7-ap-open-source-stack/wiki/FAQ).
+A FAQ is available [here](https://github.com/MOSAIC-LoPoW/dash7-ap-open-source-stack/wiki/FAQ).
 
 ## Contribute
 
